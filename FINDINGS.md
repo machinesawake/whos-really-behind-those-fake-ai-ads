@@ -81,9 +81,24 @@ We have not linked either to the ads above.
 - Americans reported losing $2.1 billion to scams that started on social media in 2025, about eight times more than in 2020. More than four in ten who lost money said it began with ordering something from an ad (FTC).
 - In a study of 1,276 people, the average score for telling real from AI-made was 51%, close to a coin toss. Older people did worse, especially on video with sound. That is about spotting AI, not about falling for scams.
 
+## 8. Linked, but not proven: Xiamen Jihong
+
+This was not in the episode. We are showing what we found, and what we could not prove.
+
+**What the pages and filings show**
+- Two shops, Panyoodt and Jozziort, name Hainan Jikeyin Digital Technology Co., Ltd. in their small print. Jozziort says that company processes its PayPal payments. We checked both pages again on 29 December 2026.
+- Xiamen Jihong Technology is listed on the Shenzhen and Hong Kong stock exchanges. Its 2025 half-year report lists 海南吉客印数字科技有限公司, the same name in Chinese, as a 100% subsidiary in the same county the shops give.
+- Three more shops, mdrhcc, Mogalyde and Xodyrz, name "Hainan Giikin Printing Digital Technology" as their PayPal company. Giikin is a name Jihong uses for its own AI system, so this may be the same company under another spelling.
+- Those three also list Abundance, one of the companies in toolnst.com's small print. Panyoodt lists Fortune, set up at the same Blackburn address.
+- Jihong's 2025 annual report says it sells to shoppers abroad through social media ads and uses AI to adapt them. That is a common, legal way to sell.
+
+**What we could not prove**
+- That Jihong or its subsidiary runs any of these shops, or knows its name is on them. Anyone can type a company's name on a website.
+- That it has anything to do with George, the canned crab or toolnst.com. toolnst names a different PayPal company.
+- That these five shops ran fake AI ads or cheated anyone. We found no ads for them by name in Meta's library.
+
 ## Left out
 
-- One larger company's name came up on a few of the shop pages. We could not show that it had anything to do with the ads, so it is not in the episode or named here. The affected cells in `evidence/shops.csv` say so.
 - Nobody's private name or street address is included.
 
 ## Still open
@@ -91,3 +106,4 @@ We have not linked either to the ads above.
 - Who owns FCNL Services LLC?
 - Who hired the three agencies to run the crab ads?
 - Who runs toolnst.com?
+- Do the shops that name Jihong's subsidiary really have anything to do with it?

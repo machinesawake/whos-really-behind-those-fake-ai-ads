@@ -59,6 +59,7 @@ Needs Python 3.12 or newer.
 
 ## How to read this fairly
 
+- Xiamen Jihong is linked to some shops by a name in their small print. We could not prove it runs them, or that it has anything to do with the ads.
 - A company named in a shop's small print is a clue, not proof that it runs the shop. Anyone can type a name on a website.
 - An ad agency listed as the payer is not the seller. Agencies buy ads for other people.
 - That a video looks AI-made is our judgement, unless a source is given.

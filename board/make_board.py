@@ -27,12 +27,13 @@ card('king',1330,160,300,150,2,'<b>Blackburn, UK</b><br>Registered address of Ab
 st('kn',1345,345,270,90,-1.5,'4 companies set up here within days')
 card('four',1330,475,300,178,-1.5,'<b>Four matching names</b><br>Abundance, Fortune, Prosperity, Blessing<br><i>Digital Technology Ltd</i>')
 card('shops',1330,695,300,130,1.5,'<b>More than a dozen shops</b><br>list one of the four')
-st('not',1675,475,206,200,-2,'A name in the small print is a clue, not proof','#f7c9a8','red')
+card('jih',1652,160,240,180,-1.5,'<b>Xiamen Jihong</b><br>Its subsidiary’s name is on some of these shops')
+st('not',1665,365,216,150,-2,'LINKED, NOT PROVEN. A name in the small print is a clue','#f7c9a8','red')
 card('meta',985,862,560,104,-.6,'<b class="big">META</b> carried ads for George, the canned crab and toolnst','#dfe6e4')
 def s(a,b,solid=True): strings.append((P[a],P[b],solid))
 s('george','fcnl');s('had','fcnl');s('fcnl','who1',False);s('george','cust')
 s('crab','mob');s('crab','mir');s('mir','who2',False)
-s('tool','pay');s('tool','king');s('king','four');s('four','shops')
+s('tool','pay');s('tool','king');s('king','four');s('four','shops');s('shops','jih',False)
 s('meta','tool');s('meta','mir');s('meta','cust')
 def path(a,b): d=math.dist(a,b); return f'M{a[0]} {a[1]} Q{(a[0]+b[0])/2} {(a[1]+b[1])/2+d*.05} {b[0]} {b[1]}'
 sv=''
