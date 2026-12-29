@@ -1,0 +1,116 @@
+[
+ {
+  "file": "georges-caps_home_source.html",
+  "sha256": "342216f1585a582d49017438ee23e7832860bc0b382cfae1f4d84e1a010f89ab",
+  "url": "https://georges-caps.com/",
+  "captured": "2026-12-27T01:18:41Z",
+  "kind": "page source as served"
+ },
+ {
+  "file": "georges-caps_home_headers.json",
+  "sha256": "b333367bb4f6baef8ad7446a4a832fc07c16c6bb97b804c22dc650b6e4d2173f",
+  "url": "https://georges-caps.com/",
+  "captured": "2026-12-27T01:18:41Z",
+  "kind": "response headers, cookies left out"
+ },
+ {
+  "file": "georges-caps_home_hf_20260817_152731_screenshot.png",
+  "sha256": "cecaf5653bb51dfba7755d4d64ded5cc60f1d493eb165d60542845abd900f72a",
+  "url": "https://georges-caps.com/cdn/shop/files/hf_20260817_152731_dcce8aa0-c63a-45b9-9be6-371f70be316d.png?v=1786980614&width=533",
+  "captured": "2026-12-27T01:18:45Z",
+  "kind": "screenshot of the image on the page, not the original file",
+  "original_name": "hf_20260817_152731_dcce8aa0-c63a-45b9-9be6-371f70be316d.png",
+  "in_source": true
+ },
+ {
+  "file": "georges-caps_home_hf_20260418_003903_screenshot.png",
+  "sha256": "88cba5bd3558d69e04c0032a7d15d7ee55dfc951330d99277909a1fd00dc65b9",
+  "url": "https://georges-caps.com/cdn/shop/files/hf_20260418_003903_fe24b5f8-8dbd-46a1-a108-38dd39c25987.png?v=1776473109&width=533",
+  "captured": "2026-12-27T01:18:46Z",
+  "kind": "screenshot of the image on the page, not the original file",
+  "original_name": "hf_20260418_003903_fe24b5f8-8dbd-46a1-a108-38dd39c25987.png",
+  "in_source": true
+ },
+ {
+  "file": "georges-caps_home_hf_20260222_084442_screenshot.png",
+  "sha256": "5dfe150cac07ea22fdad9ba7670be0f030c6b7fad24188baa25c93cde98f6e3f",
+  "url": "https://georges-caps.com/cdn/shop/files/hf_20260222_084442_0b052e1d-b933-4649-bd7d-2eacff570fa5.jpg?v=1771752672&width=1500",
+  "captured": "2026-12-27T01:18:48Z",
+  "kind": "screenshot of the image on the page, not the original file",
+  "original_name": "hf_20260222_084442_0b052e1d-b933-4649-bd7d-2eacff570fa5.jpg",
+  "in_source": true
+ },
+ {
+  "file": "hadleyshouse_home_source.html",
+  "sha256": "302787de147c8920c83c6b8eac1b7ecffa901fd548a51e878a4671dfba855cc2",
+  "url": "https://hadleyshouse.com/",
+  "captured": "2026-12-27T01:18:49Z",
+  "kind": "page source as served"
+ },
+ {
+  "file": "hadleyshouse_home_headers.json",
+  "sha256": "ccaa9e9bee563950a8d2c8b40ae038f6306c801a0c0e251df9628d6a753532ca",
+  "url": "https://hadleyshouse.com/",
+  "captured": "2026-12-27T01:18:49Z",
+  "kind": "response headers, cookies left out"
+ },
+ {
+  "file": "hadleyshouse_home_hf_20260828_151551_screenshot.png",
+  "sha256": "a230943528e2dbac7aa4a508387fddf614151ada7bcc1f484f12d389ab0a4090",
+  "url": "https://hadleyshouse.com/cdn/shop/files/hf_20260828_151551_fa80c30e-5c19-476b-adc4-5f066c003e76.png?v=1787930359&width=1500",
+  "captured": "2026-12-27T01:18:54Z",
+  "kind": "screenshot of the image on the page, not the original file",
+  "original_name": "hf_20260828_151551_fa80c30e-5c19-476b-adc4-5f066c003e76.png",
+  "in_source": true
+ },
+ {
+  "file": "hadleyshouse_home_hf_20260828_011344_screenshot.png",
+  "sha256": "61fe950a9eec4e80dd16d8085270b15c79117343f57fd46ddb21ee234ff33f93",
+  "url": "https://hadleyshouse.com/cdn/shop/files/hf_20260828_011344_5a22e138-7a87-49ea-84d1-8f918de8da83.png?v=1787879695&width=533",
+  "captured": "2026-12-27T01:18:55Z",
+  "kind": "screenshot of the image on the page, not the original file",
+  "original_name": "hf_20260828_011344_5a22e138-7a87-49ea-84d1-8f918de8da83.png",
+  "in_source": true
+ },
+ {
+  "file": "hadleyshouse_home_hf_20260828_011344_screenshot.png",
+  "sha256": "61fe950a9eec4e80dd16d8085270b15c79117343f57fd46ddb21ee234ff33f93",
+  "url": "https://hadleyshouse.com/cdn/shop/files/hf_20260828_011344_5605d2e2-a414-4f33-9367-85009843dba1.png?v=1787956552&width=533",
+  "captured": "2026-12-27T01:18:56Z",
+  "kind": "screenshot of the image on the page, not the original file",
+  "original_name": "hf_20260828_011344_5605d2e2-a414-4f33-9367-85009843dba1.png",
+  "in_source": true
+ },
+ {
+  "file": "hadleyshouse_about_source.html",
+  "sha256": "589e00276599a31f290f34a1c58f1a52c183d5c7a9ee6f4978ed7a8b12f311fc",
+  "url": "https://hadleyshouse.com/pages/about-us",
+  "captured": "2026-12-27T01:18:57Z",
+  "kind": "page source as served"
+ },
+ {
+  "file": "hadleyshouse_about_headers.json",
+  "sha256": "3053c9cf2ac12aa0678e5e0bcaf441c9f344b3544b69b63d9050453b768b1809",
+  "url": "https://hadleyshouse.com/pages/about-us",
+  "captured": "2026-12-27T01:18:57Z",
+  "kind": "response headers, cookies left out"
+ },
+ {
+  "file": "hadleyshouse_about_hf_20260828_233308_screenshot.png",
+  "sha256": "ed1bb76e0be3ac599282c67c1cb293ebf72c6f3c71d76c4d3494d212a2d1de5f",
+  "url": "https://hadleyshouse.com/cdn/shop/files/hf_20260828_233308_ae367702-b5df-46f6-9ef5-36ec29b4df7a.png?v=1787960251&width=1500",
+  "captured": "2026-12-27T01:19:01Z",
+  "kind": "screenshot of the image on the page, not the original file",
+  "original_name": "hf_20260828_233308_ae367702-b5df-46f6-9ef5-36ec29b4df7a.png",
+  "in_source": true
+ },
+ {
+  "file": "hadleyshouse_about_hf_20260828_152228_screenshot.png",
+  "sha256": "58b2f149467707973c9970a11cf988f02360725959e9da7c23d1b15e3680d796",
+  "url": "https://hadleyshouse.com/cdn/shop/files/hf_20260828_152228_8ed7bb42-f9f3-429e-8e51-2821600be5eb.png?v=1787956315&width=1500",
+  "captured": "2026-12-27T01:19:03Z",
+  "kind": "screenshot of the image on the page, not the original file",
+  "original_name": "hf_20260828_152228_8ed7bb42-f9f3-429e-8e51-2821600be5eb.png",
+  "in_source": true
+ }
+]
